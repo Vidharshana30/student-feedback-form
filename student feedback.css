@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Student Feedback</h1>
+            <p>Your Voice Matters. Help Us Improve!</p>
+        </div>
+
+        <form>
+
+            <h2>Personal Information</h2>
+
+            <div class="input-group">
+                <label>Student Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label>Register Number</label>
+                <input type="text" placeholder="Enter register number" required>
+            </div>
+
+            <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-group">
+                <label>Department</label>
+                <select required>
+                    <option value="">Select Department</option>
+                    <option>CSE</option>
+                    <option>IT</option>
+                    <option>ECE</option>
+                    <option>EEE</option>
+                    <option>Mechanical</option>
+                    <option>Civil</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Year of Study</label>
+                <select required>
+                    <option value="">Select Year</option>
+                    <option>First Year</option>
+                    <option>Second Year</option>
+                    <option>Third Year</option>
+                    <option>Fourth Year</option>
+                </select>
+            </div>
+
+            <hr>
+
+            <h2>Academic Feedback</h2>
+
+            <div class="input-group">
+                <label>How would you rate the teaching quality?</label>
+                <div class="options">
+                    <label><input type="radio" name="teaching" required> Excellent</label>
+                    <label><input type="radio" name="teaching"> Good</label>
+                    <label><input type="radio" name="teaching"> Average</label>
+                    <label><input type="radio" name="teaching"> Poor</label>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Are the classroom facilities satisfactory?</label>
+                <div class="options">
+                    <label><input type="radio" name="facility" required> Yes</label>
+                    <label><input type="radio" name="facility"> No</label>
+                    <label><input type="radio" name="facility"> Need Improvement</label>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <label>Rate the college library</label>
+                <select required>
+                    <option value="">Choose Rating</option>
+                    <option>5 - Excellent</option>
+                    <option>4 - Very Good</option>
+                    <option>3 - Good</option>
+                    <option>2 - Average</option>
+                    <option>1 - Poor</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label>Are extracurricular activities encouraged?</label>
+                <div class="options">
+                    <label><input type="radio" name="activities" required> Yes</label>
+                    <label><input type="radio" name="activities"> No</label>
+                    <label><input type="radio" name="activities"> Sometimes</label>
+                </div>
+            </div>
+
+            <hr>
+
+            <h2>Share Your Thoughts</h2>
+
+            <div class="input-group">
+                <label>What do you like most about our college?</label>
+                <textarea rows="3" placeholder="Write your thoughts..."></textarea>
+            </div>
+
+            <div class="input-group">
+                <label>What improvements would you suggest?</label>
+                <textarea rows="3" placeholder="Share your suggestions..."></textarea>
+            </div>
+
+            <div class="input-group">
+                <label>Overall Experience</label>
+                <select required>
+                    <option value="">Select Experience</option>
+                    <option>Excellent</option>
+                    <option>Very Good</option>
+                    <option>Good</option>
+                    <option>Average</option>
+                    <option>Poor</option>
+                </select>
+            </div>
+
+            <button type="submit">Submit Feedback →</button>
+
+            <p class="footer">
+                Thank you for helping us build a better campus!
+            </p>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
+<style>
+  
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 40px 15px;
+}
+
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+}
+
+.header {
+    background: linear-gradient(135deg, #4834d4, #686de0);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+form {
+    padding: 30px;
+}
+
+h2 {
+    color: #4834d4;
+    margin: 20px 0;
+    font-size: 21px;
+}
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+.input-group > label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 9px;
+    color: #333;
+}
+
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    background: #fafaff;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #686de0;
+    box-shadow: 0 0 5px rgba(104,109,224,0.3);
+}
+
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+.options label {
+    font-size: 14px;
+    color: #444;
+}
+
+.options input {
+    accent-color: #4834d4;
+    margin-right: 5px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 25px 0;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #4834d4, #686de0);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #3725a8;
+    transform: translateY(-2px);
+}
+
+.footer {
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    margin-top: 20px;
+}
+
+@media(max-width: 600px) {
+    form {
+        padding: 20px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .options {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+</style>
